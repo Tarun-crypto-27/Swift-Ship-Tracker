@@ -1,0 +1,27 @@
+<template>
+    <section class="shell">
+        <header class="masthead">
+            <div>
+                <p class="eyebrow">SHIPMENT OPERATIONS</p>
+                <h1>Swift Ship Tracker</h1>
+                <p>Book, track and manage parcels in Salesforce.</p>
+            </div>
+            <div class="actions">
+                <lightning-button label="Refresh" icon-name="utility:refresh" onclick={reload}></lightning-button>
+                <lightning-button label="New parcel" variant="brand" onclick={openNew}></lightning-button>
+            </div>
+        </header>
+        <div class="stats">
+            <article><p>Recent accessible parcels</p><strong>{total}</strong></article>
+            <article><p>On the move</p><strong>{inTransit}</strong></article>
+            <article><p>Delivered</p><strong>{delivered}</strong></article>
+        </div>
+        <div class="panel">
+            <div class="panelhead"><h2>Shipments</h2><lightning-input type="search" label="Search recent shipments" variant="label-hidden" placeholder="Tracking ID, status or location" onchange={filter}></lightning-input></div>
+            <template lwc:if={loading}><lightning-spinner alternative-text="Loading shipments" size="small"></lightning-spinner></template>
+            <template lwc:if={error}><p class="error" role="alert">{error}</p></template>
+            <lightning-datatable key-field="Id" data={filtered} columns={columns} hide-checkbox-column onrowaction={open}></lightning-datatable>
+            <p class="note">Showing up to 200 recently modified records you can access. Select a tracking ID for details and history.</p>
+        </div>
+    </section>
+</template>

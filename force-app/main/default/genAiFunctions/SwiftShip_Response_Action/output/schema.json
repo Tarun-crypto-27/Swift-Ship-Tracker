@@ -1,0 +1,12 @@
+{
+  "properties" : {
+    "promptResponse" : {
+      "title" : "promptResponse",
+      "description" : "Polite rendering of the verified result",
+      "lightning:type" : "lightning__multilineTextType",
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

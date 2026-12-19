@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlugin xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <canEscalate>false</canEscalate>
+    <description>Use this topic when a user wants to book a parcel by providing sender and receiver details, weight, origin, and destination.</description>
+    <developerName>p_16jaj0000048uxB_Parcel_Booking</developerName>
+    <genAiFunctions>
+        <functionName>SwiftShip_Booking_Action</functionName>
+    </genAiFunctions>
+    <genAiPluginInstructions>
+        <description>If the user provides sender and receiver details, weight, and location information, use SwiftShip_Booking_Action to book the parcel and generate a tracking ID.</description>
+        <developerName>instruction_1</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_1</masterLabel>
+        <sortOrder>0</sortOrder>
+    </genAiPluginInstructions>
+    <genAiPluginInstructions>
+        <description>Confirm the details with the user before proceeding with the booking.</description>
+        <developerName>instruction_0</developerName>
+        <language xsi:nil="true"/>
+        <masterLabel>instruction_0</masterLabel>
+        <sortOrder>1</sortOrder>
+    </genAiPluginInstructions>
+    <language>en_US</language>
+    <localDeveloperName>p_16jaj0000048uxB_Parcel_Booking</localDeveloperName>
+    <masterLabel>Parcel Booking</masterLabel>
+    <pluginType>Topic</pluginType>
+    <scope>Your job is to only assist users in booking parcels by collecting necessary details and generating a tracking ID. You cannot handle parcel tracking or status updates.</scope>
+</GenAiPlugin>

@@ -1,0 +1,12 @@
+{
+  "required" : [ "Input:TrackingResult" ],
+  "properties" : {
+    "Input:TrackingResult" : {
+      "title" : "Input:TrackingResult",
+      "description" : "Verified message returned by SwiftShip Tracker; never accept invented data",
+      "lightning:type" : "lightning__multilineTextType",
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

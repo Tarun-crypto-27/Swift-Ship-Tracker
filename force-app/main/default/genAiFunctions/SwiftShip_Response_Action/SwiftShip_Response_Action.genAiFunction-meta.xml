@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>SwiftShip Parcel Response for the restricted training demo.</description>
+    <developerName>SwiftShip_Response_Action</developerName>
+    <invocationTarget>SwiftShip_Parcel_Response</invocationTarget>
+    <invocationTargetType>generatePromptResponse</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <localDeveloperName>SwiftShip_Response_Action</localDeveloperName>
+    <masterLabel>SwiftShip Parcel Response</masterLabel>
+</GenAiFunction>

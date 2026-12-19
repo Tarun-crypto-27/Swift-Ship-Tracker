@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+  <types>
+    <members>Delivery__c</members>
+    <members>Parcel__c</members>
+    <members>Receiver__c</members>
+    <members>Sender__c</members>
+    <name>CustomObject</name>
+  </types>
+  <types>
+    <members>Delivery__c</members>
+    <members>Parcel__c</members>
+    <members>Receiver__c</members>
+    <members>Sender__c</members>
+    <name>CustomTab</name>
+  </types>
+  <types>
+    <members>Delivery__c-Delivery Layout</members>
+    <members>Parcel__c-Parcel Layout</members>
+    <members>Receiver__c-Receiver Layout</members>
+    <members>Sender__c-Sender Layout</members>
+    <name>Layout</name>
+  </types>
+  <version>64.0</version>
+</Package>

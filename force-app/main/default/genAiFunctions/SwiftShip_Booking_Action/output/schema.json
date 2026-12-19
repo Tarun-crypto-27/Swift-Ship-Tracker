@@ -1,0 +1,26 @@
+{
+  "properties" : {
+    "success" : {
+      "title" : "success",
+      "description" : "Whether booking completed",
+      "lightning:type" : "lightning__booleanType",
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true
+    },
+    "message" : {
+      "title" : "message",
+      "description" : "Actual result",
+      "lightning:type" : "lightning__multilineTextType",
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true
+    },
+    "parcelId" : {
+      "title" : "parcelId",
+      "description" : "Created tracking ID",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>SkillWallet named permission set for the dedicated Einstein Agent user.</description>
+    <label>Swift Ship</label>
+    <license>Einstein Agent</license>
+</PermissionSet>

@@ -1,0 +1,40 @@
+{
+  "properties" : {
+    "success" : {
+      "title" : "success",
+      "description" : "Whether operation completed",
+      "lightning:type" : "lightning__booleanType",
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true
+    },
+    "message" : {
+      "title" : "message",
+      "description" : "Actual operation result",
+      "lightning:type" : "lightning__multilineTextType",
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true
+    },
+    "parcelStatus" : {
+      "title" : "parcelStatus",
+      "description" : "Actual parcel status",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true
+    },
+    "currentLocation" : {
+      "title" : "currentLocation",
+      "description" : "Actual location",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true
+    },
+    "estimatedDelivery" : {
+      "title" : "estimatedDelivery",
+      "description" : "Actual ETA",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

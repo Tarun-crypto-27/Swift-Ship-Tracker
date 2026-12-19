@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+  <deleteConstraint>SetNull</deleteConstraint>
+  <fullName>Receiver__c</fullName>
+  <label>Receiver</label>
+  <referenceTo>Receiver__c</referenceTo>
+  <relationshipLabel>Parcels</relationshipLabel>
+  <relationshipName>Parcels</relationshipName>
+  <type>Lookup</type>
+</CustomField>

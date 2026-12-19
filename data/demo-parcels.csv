@@ -1,0 +1,5 @@
+Parcel_ID__c,Name,Status__c,Weight__c,Current_Location__c,Send_Email_Notifications__c
+P12345,Demo Parcel P12345,In Transit,1.5,Hyderabad,false
+P67890,Demo Parcel P67890,Out for Delivery,2.5,Visakhapatnam,false
+P13579,Demo Parcel P13579,Booked,3.5,Vijayawada,false
+P24680,Demo Parcel P24680,Delivered,4.5,Visakhapatnam,false

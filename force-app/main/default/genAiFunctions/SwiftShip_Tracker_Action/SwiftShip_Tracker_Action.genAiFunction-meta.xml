@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>SwiftShip Tracker for the restricted training demo.</description>
+    <developerName>SwiftShip_Tracker_Action</developerName>
+    <invocationTarget>SwiftShip_Tracker</invocationTarget>
+    <invocationTargetType>flow</invocationTargetType>
+    <isConfirmationRequired>true</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <localDeveloperName>SwiftShip_Tracker_Action</localDeveloperName>
+    <masterLabel>SwiftShip Tracker</masterLabel>
+</GenAiFunction>

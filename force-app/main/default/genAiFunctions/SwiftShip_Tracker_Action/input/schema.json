@@ -1,0 +1,36 @@
+{
+  "required" : [ "parcelId", "operation" ],
+  "properties" : {
+    "parcelId" : {
+      "title" : "parcelId",
+      "description" : "Exact parcel ID",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isUserInput" : false
+    },
+    "operation" : {
+      "title" : "operation",
+      "description" : "track or update; use track unless the operator explicitly requests an update",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isUserInput" : false
+    },
+    "newStatus" : {
+      "title" : "newStatus",
+      "description" : "Only for update: exact permitted status",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isUserInput" : false
+    },
+    "newLocation" : {
+      "title" : "newLocation",
+      "description" : "Optional new city, only for update",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isUserInput" : false
+    },
+    "confirmed" : {
+      "title" : "confirmed",
+      "description" : "True only after explicit operator confirmation",
+      "lightning:type" : "lightning__booleanType",
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

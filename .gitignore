@@ -1,0 +1,12 @@
+.sf/
+.sfdx/
+node_modules/
+.env
+*.key
+*.pem
+*.log
+coverage/
+backup/
+local-results/
+.DS_Store
+Parcel_Tracking_Agent_Preview_*.json

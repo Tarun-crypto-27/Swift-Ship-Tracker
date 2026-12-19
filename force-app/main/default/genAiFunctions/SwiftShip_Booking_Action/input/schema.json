@@ -1,0 +1,44 @@
+{
+  "required" : [ "senderName", "receiverName", "weightKg", "origin", "destination", "confirmed" ],
+  "properties" : {
+    "senderName" : {
+      "title" : "senderName",
+      "description" : "Fictional sender name in demo",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : true,
+      "copilotAction:isUserInput" : false
+    },
+    "receiverName" : {
+      "title" : "receiverName",
+      "description" : "Fictional receiver name in demo",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : true,
+      "copilotAction:isUserInput" : false
+    },
+    "weightKg" : {
+      "title" : "weightKg",
+      "description" : "Weight in kilograms",
+      "lightning:type" : "lightning__numberType",
+      "copilotAction:isUserInput" : false
+    },
+    "origin" : {
+      "title" : "origin",
+      "description" : "Origin city",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isUserInput" : false
+    },
+    "destination" : {
+      "title" : "destination",
+      "description" : "Destination city",
+      "lightning:type" : "lightning__textType",
+      "copilotAction:isUserInput" : false
+    },
+    "confirmed" : {
+      "title" : "confirmed",
+      "description" : "True only after explicit operator confirmation",
+      "lightning:type" : "lightning__booleanType",
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

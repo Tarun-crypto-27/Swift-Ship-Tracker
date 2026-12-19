@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>Parcel_ID_Required</fullName><active>true</active><errorConditionFormula>ISBLANK(Parcel_ID__c)</errorConditionFormula><errorDisplayField>Parcel_ID__c</errorDisplayField><errorMessage>Enter a unique parcel tracking ID.</errorMessage>
+</ValidationRule>

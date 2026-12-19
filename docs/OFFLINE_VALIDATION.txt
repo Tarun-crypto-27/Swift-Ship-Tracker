@@ -1,0 +1,2 @@
+PASS: 67 XML files, 7 JSON files, 4 objects, 28 custom fields; Flow/Apex/action and permission references checked.
+NOT TESTED: Salesforce org compilation, Apex test execution, licenses, deployment, UI, Agentforce preview.

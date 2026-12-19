@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+<description>Booking, tracking and delivery operations.</description><formFactors>Large</formFactors><formFactors>Small</formFactors><label>Swift Ship Tracker</label><navType>Standard</navType><tabs>SwiftShip_Console</tabs><tabs>Parcel__c</tabs><tabs>Sender__c</tabs><tabs>Receiver__c</tabs><tabs>Delivery__c</tabs><tabs>standard-Report</tabs><tabs>standard-Dashboard</tabs><uiType>Lightning</uiType>
+</CustomApplication>
